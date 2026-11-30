@@ -289,23 +289,28 @@ export async function updateClosedPRInteraction(
 
   const store_url = params.upload.store.toolboxUrl;
 
+  const toUploadedInfo = (bundle: BundlerResult["memoryBundles"][number]) => ({
+    path: bundle.path.replace(`${params.source.path.devices}/`, ""),
+    product: bundle.bundle.data.desc.product,
+    hash: bytesToHex(bundle.bundle.data.hash!),
+    store_url,
+  });
+
+  const added_bundles = bundler.memoryBundles
+    .filter((bundle) => bundle.status === "added")
+    .map(toUploadedInfo);
+  const modified_bundles = bundler.memoryBundles
+    .filter((bundle) => bundle.status === "modified")
+    .map(toUploadedInfo);
+
+  if (added_bundles.length === 0 && modified_bundles.length === 0) {
+    core.info("No bundles added or modified, skipping closed PR interaction");
+    return;
+  }
+
   const body = await parseTemplate(params, "merged-pr", {
-    added_bundles: bundler.memoryBundles
-      .filter((bundle) => bundle.status === "added")
-      .map((bundle) => ({
-        path: bundle.path.replace(`${params.source.path.devices}/`, ""),
-        product: bundle.bundle.data.desc.product,
-        hash: bytesToHex(bundle.bundle.data.hash!),
-        store_url,
-      })),
-    modified_bundles: bundler.memoryBundles
-      .filter((bundle) => bundle.status === "modified")
-      .map((bundle) => ({
-        path: bundle.path.replace(`${params.source.path.devices}/`, ""),
-        product: bundle.bundle.data.desc.product,
-        hash: bytesToHex(bundle.bundle.data.hash!),
-        store_url,
-      })),
+    added_bundles,
+    modified_bundles,
     payload,
     clock_emoji: CLOCKS[Math.floor(Math.random() * CLOCKS.length)],
   });
