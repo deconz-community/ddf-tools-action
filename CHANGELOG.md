@@ -1,5 +1,12 @@
 # @deconz-community/ddf-tools-action
 
+## 1.6.3
+
+### Patch Changes
+
+- ec7a543: Skip the merged PR comment when no DDB files were added or modified
+- 9346966: Update `@deconz-community/ddf-validator` to 2.38.1 to support the `zcl:cluster` parse function
+
 ## 1.6.2
 
 ### Patch Changes
