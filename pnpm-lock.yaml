@@ -189,8 +189,8 @@ importers:
         specifier: ^0.35.1
         version: 0.35.1
       '@deconz-community/ddf-validator':
-        specifier: ^2.38.0
-        version: 2.38.0
+        specifier: ^2.38.1
+        version: 2.38.1
       '@deconz-community/store-api-client':
         specifier: ^0.1.0
         version: 0.1.0
@@ -417,8 +417,8 @@ packages:
   '@deconz-community/ddf-bundler@0.35.1':
     resolution: {integrity: sha512-YhvzHxLPNfjnTjDiBSiP2scMwd+NyyQpnoCCzn5JF/5oAMCI7iYkfM/n0lRuaSM/PNHY3/bpPjylVUrAXWsy/A==}
 
-  '@deconz-community/ddf-validator@2.38.0':
-    resolution: {integrity: sha512-kYolYrsj8fIl/CK28SvyM8dNlbUIAIYqyjXGtyft+chsRwamyUjyUBIusX6VSgkMfQGDGbzSB0FLpBBzlIrEJA==}
+  '@deconz-community/ddf-validator@2.38.1':
+    resolution: {integrity: sha512-vaWy32Czpgm2xpPqdxoDB8jbGvzL7Iz9Hg0eSi9KPktw0vacv8mVbu5OkJzAiinWeKKgjyEsIclVA/JDO3zV7g==}
     engines: {node: '>=16.0.0', pnpm: '>=8.6.8'}
 
   '@deconz-community/store-api-client@0.1.0':
@@ -2996,7 +2996,7 @@ snapshots:
       '@noble/curves': 2.4.0
       '@noble/hashes': 2.4.0
 
-  '@deconz-community/ddf-validator@2.38.0':
+  '@deconz-community/ddf-validator@2.38.1':
     dependencies:
       zod: 4.6.7
 
