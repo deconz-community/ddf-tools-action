@@ -189,8 +189,8 @@ importers:
         specifier: ^0.35.1
         version: 0.35.1
       '@deconz-community/ddf-validator':
-        specifier: ^2.37.0
-        version: 2.37.0
+        specifier: ^2.38.1
+        version: 2.38.1
       '@deconz-community/store-api-client':
         specifier: ^0.1.0
         version: 0.1.0
@@ -417,8 +417,8 @@ packages:
   '@deconz-community/ddf-bundler@0.35.1':
     resolution: {integrity: sha512-YhvzHxLPNfjnTjDiBSiP2scMwd+NyyQpnoCCzn5JF/5oAMCI7iYkfM/n0lRuaSM/PNHY3/bpPjylVUrAXWsy/A==}
 
-  '@deconz-community/ddf-validator@2.37.0':
-    resolution: {integrity: sha512-CojVgiS19Mux79UPCOksk7IwP+LRmtFfGRzvgtVFBHnXv/TNI0e1rkRXzPpccx6tr6uKTjJA5ee3s7/ZuS0llA==}
+  '@deconz-community/ddf-validator@2.38.1':
+    resolution: {integrity: sha512-vaWy32Czpgm2xpPqdxoDB8jbGvzL7Iz9Hg0eSi9KPktw0vacv8mVbu5OkJzAiinWeKKgjyEsIclVA/JDO3zV7g==}
     engines: {node: '>=16.0.0', pnpm: '>=8.6.8'}
 
   '@deconz-community/store-api-client@0.1.0':
@@ -1068,6 +1068,7 @@ packages:
   '@typespec/ts-http-runtime@0.3.10':
     resolution: {integrity: sha512-vddvvtZ7sejSlCv+OIkn2ztjB1O31Fc2JsxI/YK725r3elXXlF/J3o3lbXJFRhoeWRWK1tjdZ+GTi6Fdtrp+EA==}
     engines: {node: '>=22.0.0'}
+    deprecated: A newer version 0.3.11 has been published.
 
   '@vitest/browser-preview@5.1.0':
     resolution: {integrity: sha512-z9SbodBSMoJtYy5VTCaSP5SSZfNYRlfIlR0P/uH1PAuhUJbstSyOYvxXCYmqG+EemIiZzd3uGUtREX5zbXLR8A==}
@@ -2657,10 +2658,12 @@ packages:
   yuku-core@0.19.0:
     resolution: {integrity: sha512-kYK9e1XdfirNhkipzW0wmMcSWcVF/CWnuugodfVYRCUwvoBefweL9HzB96OiKEhsx78V5WbUxbJqlizMX869Qg==}
     engines: {node: '>=14.18.0'}
+    deprecated: 'Yuku is now one package with one core. Use "yuku" instead: https://yuku.fyi/javascript/. Existing installs keep working but get no more fixes.'
 
   yuku-parser@0.19.0:
     resolution: {integrity: sha512-XrBh9ZiQK5mJVRxZBAvD6LwRyAYrK3MFtH3+onyuxFL5hFD44EC3QOmIC1FjTj6H2MMwq46/NAI+NZxLZPZgxg==}
     engines: {node: '>=14.18.0'}
+    deprecated: 'Yuku is now one package with one core. Use "yuku" instead: https://yuku.fyi/javascript/. Existing installs keep working but get no more fixes.'
 
   zip-stream@6.0.1:
     resolution: {integrity: sha512-zK7YHHz4ZXpW89AHXUPbQVGKI7uvkd3hzusTdotCg1UxyaVtg0zFJSTfW/Dq5f7OBBVnq6cZIaC8Ti4hb6dtCA==}
@@ -2993,7 +2996,7 @@ snapshots:
       '@noble/curves': 2.4.0
       '@noble/hashes': 2.4.0
 
-  '@deconz-community/ddf-validator@2.37.0':
+  '@deconz-community/ddf-validator@2.38.1':
     dependencies:
       zod: 4.6.7
 
